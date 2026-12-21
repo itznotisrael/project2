@@ -15,55 +15,80 @@
 - The project combines backend application infrastructure, external API integration, asynchronous JavaScript, and responsive frontend development to create an interactive anime discovery experience.
 
 ## Features
+- List the features used in the project
+    - **Dynamic Anime Database**:
+        - Integrates the AniList GraphQL API to retrieve anime information.
+        - Displays anime titles, cover artwork, average scores, and popularity rankings.
+        - Retrieves 25 anime entries per API request.
+        - Supports additional pagination through a Load More button.
 
-    - **Dynamic Anime Database**
-        - 
-        - 
-        - 
-        - 
-    - 
-        - 
-        - 
-        - 
-        - 
-        - 
-    - 
-        - 
-        - 
-        - 
-    - 
-        - 
-        - 
-    - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-    - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
+    - **Anime Format Filtering**:
+        - Filter the anime collection by five formats:
+        - TV, Movie, Special, ONA, OVA
+    - **Sorting Functionality**:
+        - **Score**: Highest-rated anime first.
+        - **Popularity**: Most popular anime first.
+        - **Title**: Alphabetical order.
+    - **Grid and List Viewing**
+        - Switch between two presentation modes:
+
+        - **Grid View:** Displays anime through a visual card-based layout.
+        - **List View:** Presents anime in a compact horizontal layout.
+
+        - Keyboard shortcuts provide additional navigation:
+
+        - **G**: Switch to Grid View.
+        - **L**: Switch to List View.
+    - **Interactive Anime Cards**
+        - Each anime entry includes:
+        - Anime cover artwork.
+        - Entry number.
+        - Anime title.
+        - Average score.
+        - Popularity ranking.
+        - External link to view additional information on AniList.
+    - **User Interface and Accessibility**
+        - Animated background with a subtle grid effect.
+        - Gradient typography and glowing interface elements.
+        - Animated card entrances and hover interactions.
+        - Loading indicators during API requests.
+        - Error messaging when anime data cannot be retrieved.
+        - Responsive layouts for desktop and mobile devices.
+        - Reduced-motion support for users who prefer fewer animations.
+        - Keyboard shortcuts that avoid interfering with form inputs.
 
 ## Technologies Used
 
 - List the technologies and tools used in the project:
-    - **Languages**: HTML, CSS, JavaScript
-    - **Libraries**: (e.g., GSAP for animations)
-    - **APIs**: Public APIs where the data set comes from
-    - **Other**: Figma for design, Adobe Illustrator for illustrations, OpenAI for A.I. generated assets, etc.
+    - **Languages**:
+        - HTML(Application structure and semantic markup)
+        - CSS(Responsive layouts, animations, and visual styling)
+        - JavaScript(Application logic and interactive functionality)
+        - Node.js(Server-side JavaScript runtime)
+        - Express.js(Backend application framework)
+    
+    - **Libraries**:
+        - Handlebars(Dynamic HTML templating)
 
-## Credits
+    - **APIs**: 
+        - AniList GraphQL API(External anime data retrieval)
+        - Fetch API(Asynchronous GraphQL requests)
 
-- List any third-party assets used in the project (e.g., sound effects, images, fonts) and provide proper attribution.
-- Acknowledge any resources, tutorials, or references you used to help complete the project.
+    - **Others**:
+        - Render(Application deployment and hosting)
 
 ## Future Enhancements
 
-- List any features you would’ve liked to add if given more time
+    - Add search functionality for anime titles.
+
+    - Introduce genre and release-year filtering.
+
+    - Develop dedicated anime information pages.
+
+    - Add watchlists and favorite collections.
+
+    - Implement persistent user preferences.
+
+    - Introduce more advanced pagination controls.
+
+    - Improve API request caching and error recovery.
