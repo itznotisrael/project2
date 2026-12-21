@@ -1,21 +1,55 @@
-# MEDP33100 - Project 2 Data Visualization
-
-## Team members
-
-- Add all the names of all the team members
+# Anime Explorer
 
 ## Live Demo
 
-- Include a link to the live version of the project hosted on Render.
+- https://anime-explorer-9y7b.onrender.com/
 
 ## Project Overview
 
-- Briefly describe the purpose of the project.
-- Explain what live data set was used, and what you hope users would learn about the data set by using your project
+- Anime Explorer is a data-driven web application designed to make discovering and browsing anime more interactive.
+
+- The application connects to the AniList GraphQL API to retrieve anime information, including titles, cover artwork, average scores, popularity rankings, and links to individual AniList pages.
+
+- Rather than displaying a static collection, Anime Explorer dynamically retrieves and renders anime entries based on the user's selected preferences.
+
+- The project combines backend application infrastructure, external API integration, asynchronous JavaScript, and responsive frontend development to create an interactive anime discovery experience.
 
 ## Features
 
-- List all (at least 3) distinct types of user interaction, such as filtering, sorting, modifying data views, or changing the data presentation.
+    - **Dynamic Anime Database**
+        - 
+        - 
+        - 
+        - 
+    - 
+        - 
+        - 
+        - 
+        - 
+        - 
+    - 
+        - 
+        - 
+        - 
+    - 
+        - 
+        - 
+    - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+    - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
 
 ## Technologies Used
 
