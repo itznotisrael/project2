@@ -79,16 +79,4 @@
 
 ## Future Enhancements
 
-    - Add search functionality for anime titles.
-
-    - Introduce genre and release-year filtering.
-
-    - Develop dedicated anime information pages.
-
-    - Add watchlists and favorite collections.
-
-    - Implement persistent user preferences.
-
-    - Introduce more advanced pagination controls.
-
-    - Improve API request caching and error recovery.
+- List any features you would’ve liked to add if given more time
